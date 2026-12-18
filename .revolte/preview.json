@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "start": "python3 -m http.server --bind 0.0.0.0 --directory public \"$PORT\"",
+  "port": 4173,
+  "install": [],
+  "services": []
+}
